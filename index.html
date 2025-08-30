@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi primera web</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <table style="width: 500px;">
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Precio Ref.</th>
+                <th>Cantidad</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Jamon Espalda</td>
+                <td>2,80</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>Queso Amarillo</td>
+                <td>2,30</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Ricota</td>
+                <td>1,80</td>
+                <td>0,5</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <td></td>
+            <td>Total: 6.90</td>
+            <td></td>
+        </tfoot>
+    </table>
+    <!-- ul es lista no ordenada -->
+    <ul>
+        <li>Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+        <li>Elemento 4</li>
+    </ul>
+ <!-- ul es lista ordenada -->
+    <ol>
+        <li value="50">Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+        <li>Elemento 4</li>
+        <li>
+            <ol>
+                <li style="list-style-type: lower-roman;">sub elemento 1</li>
+                <li style="list-style-type: lower-roman;">sub elemento 2</li>
+                <li style="list-style-type: lower-roman;">sub elemento 3</li>
+            </ol>
+        </li>
+    </ol>
+
+
+    <form action="/formulario" method="post">
+        <label for="Nombre">Nombre</label>
+        <input value="Juan" type="text" id="Nombre" name="Nombre" placeholder="Nombre" />
+        <br>
+        <label for="Apellido">Apellido</label>
+        <input value="Perez" type="text" id="Apellido" name="Apellido" placeholder="Apellido" />
+        <br>
+        <label for="Comentario">Comentario</label>
+        <textarea cols="50" rows="10" name="Comentario" id="comentario" placeholder="Ingrese comentario">Valor por defecto</textarea>
+        <br>
+        <button type="button"><img src="img/gatito.png" width="100"/>Tipo botón</button>
+        <button type="reset">Tipo reset</button>
+        <button type="submit">Tipo submit</button>
+    </form>
+    <h1>Mi primer heading</h1>
+    <h2>Mi segundo heading</h2>
+    <h3>Mi tercer heading</h3>
+    <h4>Mi cuarto heading</h4>
+    <h5>Mi quinto heading</h5>
+    <h6>Gatito feliz</h6>
+    <p>Gatito feliz está muy feliz</p>
+    <p>Gatito triste está muy triste</p>
+    <hr>
+    <h2>Gatito Felipe</h2>
+
+    <a href="blog.html">Ir al Blog</a>
+
+    <p>
+        Este texto es <span style="color: blue;">mucho mas largo</span>
+        y es para mostar <br><br>
+        la etiqueta de span!
+    </p>
+    <!--Este texto es un comentario y no va a
+    aparecer en el explorador -->
+    <a target="_blank" href="http://google.com/">Ir a Google</a> <br>
+    <img src="img/gatito.png" width="400"/>
+
+</body>
+</html>
